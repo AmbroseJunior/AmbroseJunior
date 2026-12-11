@@ -20,7 +20,7 @@
 - Infrastructure as Code (IaC): Terraform
 - Containerization & Orchestration: Docker · Kubernetes
 - CI/CD & DevSecOps: GitHub Actions · Trivy (Container & IaC Vulnerability Scanning) · Git Workflows
-- Observability & Monitoring:** Prometheus
+- Observability & Monitoring: Prometheus
 
 ![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
@@ -36,7 +36,7 @@
 ### 💻 Software Engineering & AI-Assisted Development
 - Backend, APIs & Data: Python (FastAPI, SQLAlchemy, AsyncPG, Pydantic) · SQL · PostgreSQL · TypeScript · Node.js (Fastify) · REST APIs
 - Frontend: React · Next.js · Tailwind CSS
-- AI-Assisted Engineering:** Claude Code Expert · AI Pair Programming · Agentic Coding Workflows
+- AI-Assisted Engineering: Claude Code Expert · AI Pair Programming · Agentic Coding Workflows
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
