@@ -15,11 +15,11 @@
 ## 🛠️ Technical Stack & Core Expertise
 
 ### ☁️ Cloud Engineering, Infrastructure & DevSecOps
-- Cloud Platform:** Google Cloud Platform (GCP) · Compute Engine · GKE · Cloud Storage · IAM · VPC Networking
-- Operating Systems & Automation:** Linux (CentOS Stream · Kali · Ubuntu) · Bash · Python
-- Infrastructure as Code (IaC):** Terraform
-- Containerization & Orchestration:** Docker · Docker Compose · Kubernetes
-- CI/CD & DevSecOps:** GitHub Actions · Trivy (Container & IaC Vulnerability Scanning) · Git Workflows
+- Cloud Platform: Google Cloud Platform (GCP) · Compute Engine · GKE · Cloud Storage · IAM · VPC Networking
+- Operating Systems & Automation: Linux (CentOS 09 Stream) · Python
+- Infrastructure as Code (IaC): Terraform
+- Containerization & Orchestration: Docker · Kubernetes
+- CI/CD & DevSecOps: GitHub Actions · Trivy (Container & IaC Vulnerability Scanning) · Git Workflows
 - Observability & Monitoring:** Prometheus
 
 ![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
@@ -34,8 +34,8 @@
 ---
 
 ### 💻 Software Engineering & AI-Assisted Development
-- Backend, APIs & Data:** Python (FastAPI, SQLAlchemy, AsyncPG, Pydantic) · SQL · PostgreSQL · TypeScript · Node.js (Fastify) · REST APIs
-- Frontend:** React · Next.js · Tailwind CSS
+- Backend, APIs & Data: Python (FastAPI, SQLAlchemy, AsyncPG, Pydantic) · SQL · PostgreSQL · TypeScript · Node.js (Fastify) · REST APIs
+- Frontend: React · Next.js · Tailwind CSS
 - AI-Assisted Engineering:** Claude Code Expert · AI Pair Programming · Agentic Coding Workflows
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
