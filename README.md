@@ -33,24 +33,14 @@
 
 ---
 
-### 📊 **Data Analytics & Business Systems**
-- **Querying & Analysis:** SQL · Python · Google BigQuery · PostgreSQL
-- **BI & CRM Platforms:** Power BI · Salesforce CRM (Certified User)
-
-![BigQuery](https://img.shields.io/badge/BigQuery-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
-![Salesforce](https://img.shields.io/badge/Salesforce-00A1E0?style=flat-square&logo=salesforce&logoColor=white)
-
----
-
 ### 💻 **Software Engineering & AI-Assisted Development**
-- **Backend & APIs:** Python (FastAPI, SQLAlchemy, AsyncPG, Pydantic) · TypeScript · Node.js (Fastify) · REST APIs
+- **Backend, APIs & Data:** Python (FastAPI, SQLAlchemy, AsyncPG, Pydantic) · SQL · PostgreSQL · TypeScript · Node.js (Fastify) · REST APIs
 - **Frontend:** React · Next.js · Tailwind CSS
 - **AI-Assisted Engineering:** Claude Code Expert · AI Pair Programming · Agentic Coding Workflows
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-025E8A?style=flat-square&logo=postgresql&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
 ![Claude](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=anthropic&logoColor=white)
