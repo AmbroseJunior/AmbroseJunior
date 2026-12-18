@@ -55,6 +55,6 @@
 
 ## 📬 Connect with Me
 
-- 📧 **Email:[nadis2u@gmail.com](mailto:nadis2u@gmail.com)
-- 💼 **LinkedIn: [Nnamdi Ambrose Junior Eze](https://www.linkedin.com/in/nnamdi-ambrose-junior-eze-045094150/)
-- 🐙 **GitHub: [https://github.com/AmbroseJunior](https://github.com/AmbroseJunior)
+- 📧 Email:[nadis2u@gmail.com](mailto:nadis2u@gmail.com)
+- 💼 LinkedIn: [Nnamdi Ambrose Junior Eze](https://www.linkedin.com/in/nnamdi-ambrose-junior-eze-045094150/)
+- 🐙 GitHub: [https://github.com/AmbroseJunior](https://github.com/AmbroseJunior)
