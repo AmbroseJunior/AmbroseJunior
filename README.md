@@ -39,7 +39,7 @@
 
 ---
 
-### 💻 Software Engineering & AI-Assisted Development
+### 💻 Software Engineering
 - Backend, APIs & Data: Python (FastAPI, SQLAlchemy, AsyncPG, Pydantic) · SQL · PostgreSQL · TypeScript · Node.js (Fastify) · REST APIs
 - Frontend: React · Next.js · Tailwind CSS
 - AI-Assisted Engineering: Claude Code Expert · AI Pair Programming · Agentic Coding Workflows
