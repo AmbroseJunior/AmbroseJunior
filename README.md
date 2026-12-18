@@ -31,6 +31,9 @@
 ![Trivy](https://img.shields.io/badge/Trivy-1904DA?style=flat-square&logo=aquasecurity&logoColor=white)
 ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white)
 
+
+<img src="D:\nadis\Documents\My HomeLab Setup.drawio" alt="MyIdealHomeLab SetUp" width="180" />
+
 ---
 
 ### 💻 Software Engineering & AI-Assisted Development
