@@ -33,7 +33,7 @@
 
 
 <p align="center">
-  <img src="./My HomeLab Setup.png" alt="My Ideal HomeLab Setup" width="700" />
+  <img src="./My HomeLab Setup.png" alt="My Ideal HomeLab Setup" width="800" />
 </p>
 
 
