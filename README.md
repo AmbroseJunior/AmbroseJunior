@@ -32,7 +32,10 @@
 ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white)
 
 
-<img src="D:\nadis\Documents\My HomeLab Setup.drawio" alt="MyIdealHomeLab SetUp" width="180" />
+<p align="center">
+  <img src="./My HomeLab Setup.png" alt="My Ideal HomeLab Setup" width="700" />
+</p>
+
 
 ---
 
