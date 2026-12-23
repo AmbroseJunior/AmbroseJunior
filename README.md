@@ -14,7 +14,7 @@
 
 ## 🛠️ Technical Stack & Core Expertise
 
-### ☁️ Cloud Engineering, Infrastructure & DevSecOps
+### ☁️ Cloud Engineering, Infrastructure & DevOps
 - Cloud Platform: Google Cloud Platform (GCP) · Compute Engine · GKE · Cloud Storage · IAM · VPC Networking
 - Operating Systems & Automation: Linux (CentOS 09 Stream) · Python
 - Infrastructure as Code (IaC): Terraform
