@@ -8,21 +8,21 @@
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 ![Trivy](https://img.shields.io/badge/Trivy-1904DA?style=for-the-badge&logo=aquasecurity&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-025E8A?style=for-the-badge&logo=postgresql&logoColor=white)
+
 
 ---
 
-## 🛠️ Technical Stack & Core Expertise
+## 🛠️ Tech Stack
 
 ### ☁️ Cloud Engineering, Infrastructure & DevOps
-- Cloud Platform: Google Cloud Platform (GCP) · Compute Engine · GKE · Cloud Storage · IAM · VPC Networking
+- Cloud Platform: AWS
 - Operating Systems & Automation: Linux (CentOS 09 Stream) · Python
 - Infrastructure as Code (IaC): Terraform
 - Containerization & Orchestration: Docker · Kubernetes
 - CI/CD & DevSecOps: GitHub Actions · Trivy (Container & IaC Vulnerability Scanning) · Git Workflows
-- Observability & Monitoring: Prometheus
+- Observability & Monitoring: Prometheus, DataDog
 
-![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=flat-square&logo=terraform&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
@@ -30,6 +30,8 @@
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 ![Trivy](https://img.shields.io/badge/Trivy-1904DA?style=flat-square&logo=aquasecurity&logoColor=white)
 ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white)
+![Datadog](https://img.shields.io/badge/Datadog-632CA6?style=flat-square&logo=datadog&logoColor=white)
+
 
 
 <p align="center">
